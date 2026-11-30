@@ -25,7 +25,7 @@ IstatApiDuckDBExt = "DuckDB"
 IstatApiTimeSeriesExt = "TimeSeries"
 
 [compat]
-CSV = "0.10"
+CSV = "0.10, 1"
 DataFrames = "1"
 Dates = "1"
 DuckDB = "1, 2"
